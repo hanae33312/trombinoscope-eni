@@ -1,8 +1,23 @@
 body{background-color: 	#D9C3A3; color: #654321;font-family: 'Cormorant Garamond', serif;}
 h1 {color: black;}
-body.sombre{
-     background-color: black ; color: goldenrod; }
+body.sombre {
+    background-color: black;
+    color: goldenrod;
+}
 
+body.sombre header {
+    background-color: #222;
+}
+
+body.sombre .carte,
+body.sombre .rectangle,
+body.sombre .form-preferences,
+body.sombre fieldset,
+body.sombre #table {
+    background-color: #333;
+    color: goldenrod;
+}
+body.sombre p{color:white;}
      header{
           background-color: #b79055;
         display: flex;
@@ -124,4 +139,78 @@ footer a {
     color: white;
     text-decoration: none;
     border-radius: 10px;
+}
+/* RESPONSIVE PETITS ECRANS */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    header img {
+        width: 6rem;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        font-size: 1rem;
+        padding: 0.6rem 0.8rem;
+    }
+
+    main {
+        padding: 1rem;
+    }
+
+    fieldset {
+        margin: 1rem auto;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #table {
+        width: 100%;
+        margin: 1rem 0;
+        font-size: 0.9rem;
+    }
+
+    th,
+    td {
+        padding: 0.5rem;
+    }
+
+    #conteneurCarte {
+        gap: 1rem;
+    }
+
+    .carte {
+        width: 90%;
+        height: auto;
+        min-height: 10rem;
+    }
+
+    .page-informations,
+    .page-preferences {
+        padding: 1rem;
+    }
+
+    .rectangle,
+    .form-preferences {
+        padding: 1rem;
+    }
+
+    footer a {
+        padding: 0.8rem 1rem;
+        font-size: 1rem;
+    }
 }
