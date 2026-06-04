@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Trombinoscope de la promo EDWM2605FT">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promo ENI - Préférences</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/preferences.css">
+    <script src="../script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <img src="../image/logo.png" alt="logo-eni">
+        <h1>Promo EDWM2605FT</h1>
+        <nav>
+            <a href="index.html">Accueil</a>
+            <a href="preferences.html">Préférences</a>
+            <a href="">Carte</a>
+            <a href="informations.html"> Informations</a>
+        </nav>
+        </header>
+        <main class="page-preferences">
+
+    <h2>Préférences</h2>
+
+    <form class="form-preferences">
+
+        <div class="bloc-preference">
+            <label for="theme">Thème du site</label>
+
+            <select name="theme" id="theme">
+                <option value="clair">Clair</option>
+                <option value="sombre">Sombre</option>
+            </select>
+        </div>
+
+        <div class="bloc-preference">
+
+            <label for="afficher">
+                Format d'affichage de la liste des apprenants
+            </label>
+
+            <input type="radio" id="afficher" name="format" value="liste" checked>
+            <label for="afficher">Liste</label>
+
+            <input type="radio" id="carte" name="format" value="carte">
+            <label for="carte">Carte</label>
+
+        </div>
+
+        <button id="enregistrer" type="submit">
+            Enregistrer
+        </button>
+
+    </form>
+
+    <footer>
+        <a href="index.html">Retour à la page d'accueil</a>
+    </footer>
+
+</main>
+
+  
+</body>
+</html>

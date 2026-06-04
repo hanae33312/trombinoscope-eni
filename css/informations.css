@@ -1,0 +1,67 @@
+.page-informations {
+    max-width: 60rem;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.bloc-info {
+    margin-bottom: 2rem;
+}
+
+.bloc-info h2 {
+    margin-bottom: 0.8rem;
+    color: #654321;
+}
+
+.rectangle {
+    background-color: #F5E6D3;
+    border: 0.1rem solid #977035;
+    border-radius: 0.8rem;
+    padding: 1.2rem;
+    box-shadow: 0 0.25rem 0.5rem rgba(0,0,0,0.15);
+}
+
+.rectangle p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+.rectangle ul {
+    margin: 0;
+    padding-left: 1.5rem;
+}
+
+.rectangle li {
+    margin-bottom: 0.6rem;
+}
+
+.rectangle a {
+    color: #654321;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.rectangle a:hover {
+    color: brown;
+    text-decoration: underline;
+}
+
+
+footer {
+    text-align: center;
+    margin-top: 2.5rem;
+    padding-bottom: 1.5rem;
+}
+
+footer a {
+    display: inline-block;
+    padding: 1rem 2rem;
+    background-color: #b79055;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+footer a:hover {
+    background-color: #654321;
+}
